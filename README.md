@@ -11,6 +11,17 @@ Ve a Add file → Create new file.
 3. Rellena título, fecha, versículo, paráfrasis y etiquetas, y escribe.
 4. Guarda y sube el cambio a GitHub. La web se actualiza sola en 1–2 minutos.
 
+## Los símbolos que más vas a usar
+
+Escribes en GitHub   Se ve en el blog
+**texto**	            texto en negrita
+*texto*	              texto en cursiva
+## Lo que aprendí	Subtítulo de sección
+1. Primero	        Lista numerada (1, 2, 3…)
+- Algo	            Lista con puntos
+> Si algún día lees esto…	      Cita destacada
+Una línea en blanco     Nuevo párrafo
+
 ## Verlo en mi ordenador antes de publicar
 ```
 npm install      (solo la primera vez)
