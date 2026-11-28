@@ -1,6 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
+import Base from '../layouts/Base.astro';
+import santorini from './relatos/santorini.jpg';
+---
+---
 <Base titulo="Sobre mí" activo="sobre-mi">
   <h1 class="titulo-seccion">Sobre mí</h1>
   <div class="texto-pagina">
@@ -8,6 +12,7 @@ import Base from '../layouts/Base.astro';
     <p>Decido comenzar este blog el 28 de noviembre del 2026 para lograr redactar mis vivencias para mi yo del futuro, lo he intentado desde el 2016 en wordpress pero la aplicación ha cambiado tanto que ya no le sigo las actualizaciones. Escribo aquí mis vivencias y recuerdos para que no se pierdan. Cada relato termina con un versículo dicho con mis propias palabras, porque quiero que mi vida quede escrita como lo que ha sido: una serie de lecciones en las que Dios ha estado presente.</p>
     <p>De momento estoy en una parada técnica en McDonald, como un PIT en la F1, mientras agarro confianza al hablar en inglés </p>
     <p>Y si algún día la memoria me falla, quiero poder sentarme a leer estas páginas y reencontrarme conmigo.</p>
+    <img src={santorini.src} alt="Santorini" style="max-width:100%; height:auto; border-radius:14px; display:block; margin:1.5rem auto 0;" />
   </div>
 ![](./santorini.jpg)
 
