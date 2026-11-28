@@ -148,7 +148,8 @@ a:hover { color: var(--lila-800); }
 .texto-pagina { background: var(--tarjeta); border: 1px solid var(--lila-200); border-radius: var(--radio); padding: 2rem; margin: 1rem 0 3rem; font-family: var(--serif); font-size: 1.1rem; }
 
 .pie { text-align: center; padding: 2rem 0 3rem; color: var(--texto-suave); font-size: 0.85rem; }
-
+.relato .cuerpo img { max-width: 100%; height: auto; border-radius: 14px; display: block; margin: 1.5rem auto 0.4rem; }
+.relato .cuerpo img + em { display: block; text-align: center; font-size: 0.9rem; color: var(--texto-suave); }
 /* ——— Versión para imprimir (para hacer tu libro) ——— */
 @media print {
   body { background: #fff; font-size: 12pt; }
