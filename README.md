@@ -4,6 +4,8 @@
 
 
 ## Escribir un relato nuevo
+Entra en la carpeta src → content → relatos.
+Ve a Add file → Create new file.
 1. Copia `PLANTILLA-RELATO.md` dentro de `src/content/relatos/`.
 2. Ponle un nombre sin espacios ni tildes (`mi-primer-invierno.md`).
 3. Rellena título, fecha, versículo, paráfrasis y etiquetas, y escribe.
