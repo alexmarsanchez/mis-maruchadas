@@ -4,6 +4,7 @@ fecha: 2016-07-23
 lugar: "Barquisimeto, Venezuela"
 versiculo: "Proverbios 13:20"
 parafrasis: "Rodéate de gente sabia y acabarás pareciéndote a ella. Y si te toca ser el adulto, sé tú esa compañía sabia para alguien que todavía está aprendiendo a caminar."
+resumen: "Escribí esto cuando era líder de adolescentes en mi iglesia de Barquisimeto. Hoy entiendo aún mejor lo importante que fue estar a su lado."
 etiquetas: ["Adolescentes","Liderazgo", "Fe", "Nuevos comienzos"]
 ---
 
