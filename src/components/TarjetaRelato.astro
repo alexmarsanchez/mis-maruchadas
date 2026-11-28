@@ -1,0 +1,21 @@
+---
+import { url, formatearFecha, slugify } from '../utils';
+
+const { relato } = Astro.props;
+const { titulo, fecha, versiculo, resumen, etiquetas, lugar } = relato.data;
+---
+<article>
+  <a class="tarjeta" href={url(`relatos/${relato.id}/`)}>
+    <div class="meta">{formatearFecha(fecha)}{lugar && ` · ${lugar}`}</div>
+    <h2>{titulo}</h2>
+    {resumen && <p>{resumen}</p>}
+    <div class="cita-mini">✦ {versiculo}</div>
+  </a>
+  {etiquetas.length > 0 && (
+    <ul class="etiquetas" style="margin-top:0.6rem; padding-left:0.4rem">
+      {etiquetas.map((e: string) => (
+        <li><a class="etiqueta" href={url(`etiquetas/${slugify(e)}/`)}>{e}</a></li>
+      ))}
+    </ul>
+  )}
+</article>

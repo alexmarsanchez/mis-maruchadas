@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import TarjetaRelato from '../../components/TarjetaRelato.astro';
+import { relatosPublicados, todasLasEtiquetas, slugify } from '../../utils';
+
+export async function getStaticPaths() {
+  const relatos = await relatosPublicados();
+  const etiquetas = await todasLasEtiquetas();
+  return etiquetas.map(([nombre]) => ({
+    params: { etiqueta: slugify(nombre) },
+    props: { nombre, relatos: relatos.filter((r) => r.data.etiquetas.includes(nombre)) },
+  }));
+}
+
+const { nombre, relatos } = Astro.props;
+---
+<Base titulo={nombre} activo="etiquetas">
+  <h1 class="titulo-seccion">{nombre}</h1>
+  <section class="lista">
+    {relatos.map((r: any) => <TarjetaRelato relato={r} />)}
+  </section>
+</Base>

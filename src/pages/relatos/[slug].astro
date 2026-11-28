@@ -1,0 +1,43 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { relatosPublicados, formatearFecha, slugify, url } from '../../utils';
+
+export async function getStaticPaths() {
+  const relatos = await relatosPublicados();
+  return relatos.map((relato) => ({ params: { slug: relato.id }, props: { relato } }));
+}
+
+const { relato } = Astro.props;
+const { titulo, fecha, versiculo, parafrasis, etiquetas, lugar, resumen } = relato.data;
+const { Content } = await render(relato);
+---
+<Base titulo={titulo} descripcion={resumen}>
+  <article class="relato">
+    <header>
+      <div class="meta">{formatearFecha(fecha)}{lugar && ` · ${lugar}`}</div>
+      <h1>{titulo}</h1>
+      <span class="versiculo-ref">✦ {versiculo}</span>
+    </header>
+
+    <div class="cuerpo">
+      <Content />
+    </div>
+
+    <aside class="parafrasis">
+      <p class="rotulo">La Palabra, con mis palabras</p>
+      <p class="texto">{parafrasis}</p>
+      <span class="fuente">— Basado en {versiculo}</span>
+    </aside>
+
+    <div class="pie-relato">
+      <ul class="etiquetas">
+        {etiquetas.map((e: string) => (
+          <li><a class="etiqueta" href={url(`etiquetas/${slugify(e)}/`)}>{e}</a></li>
+        ))}
+      </ul>
+      <button class="boton" onclick="window.print()">🖨️ Imprimir este relato</button>
+    </div>
+  </article>
+  <p class="no-imprimir" style="text-align:center"><a href={url()}>← Volver a todos los relatos</a></p>
+</Base>

@@ -1,0 +1,54 @@
+---
+import '../styles/global.css';
+import { url } from '../utils';
+
+interface Props {
+  titulo?: string;
+  descripcion?: string;
+  activo?: 'inicio' | 'etiquetas' | 'sobre-mi';
+}
+
+const { titulo, descripcion = 'Vivencias y recuerdos de Alexmar, cada uno con una lección de la Palabra.', activo } = Astro.props;
+const nombreSitio = 'Mis Maruchadas';
+const tituloCompleto = titulo ? `${titulo} · ${nombreSitio}` : nombreSitio;
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="icon" type="image/svg+xml" href={url('favicon.svg')} />
+    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:description" content={descripcion} />
+  </head>
+  <body>
+    <div class="contenedor">
+      <header class="cabecera">
+        <svg class="flor" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+          <g fill="#d2bdec">
+            <circle cx="22" cy="11" r="8" /><circle cx="33" cy="20" r="8" />
+            <circle cx="28" cy="33" r="8" /><circle cx="16" cy="33" r="8" /><circle cx="11" cy="20" r="8" />
+          </g>
+          <circle cx="22" cy="23" r="5.5" fill="#f6dbe6" />
+        </svg>
+        <a class="marca" href={url()}>{nombreSitio}</a>
+        <p class="sublema">Pan de mi vida</p>
+        <p class="lema">Mis vivencias y recuerdos, convertidos en lecciones de la Palabra</p>
+        <nav class="menu" aria-label="Principal">
+          <a href={url()} aria-current={activo === 'inicio' ? 'page' : undefined}>Relatos</a>
+          <a href={url('etiquetas/')} aria-current={activo === 'etiquetas' ? 'page' : undefined}>Categorías</a>
+          <a href={url('sobre-mi/')} aria-current={activo === 'sobre-mi' ? 'page' : undefined}>Sobre mí</a>
+        </nav>
+      </header>
+      <main>
+        <slot />
+      </main>
+      <footer class="pie">
+        Escrito con cariño por Alexmar · Dublín<br />
+        «Lámpara es a mis pies tu palabra» — Salmo 119:105
+      </footer>
+    </div>
+  </body>
+</html>

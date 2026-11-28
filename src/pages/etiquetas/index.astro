@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import { todasLasEtiquetas, slugify, url } from '../../utils';
+
+const etiquetas = await todasLasEtiquetas();
+---
+<Base titulo="Categorías" activo="etiquetas">
+  <h1 class="titulo-seccion">Categorías</h1>
+  <ul class="nube">
+    {etiquetas.map(([nombre, cantidad]) => (
+      <li><a class="etiqueta" href={url(`etiquetas/${slugify(nombre)}/`)}>{nombre} · {cantidad}</a></li>
+    ))}
+  </ul>
+</Base>

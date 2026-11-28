@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import TarjetaRelato from '../components/TarjetaRelato.astro';
+import { relatosPublicados } from '../utils';
+
+const relatos = await relatosPublicados();
+---
+<Base activo="inicio">
+  <section class="lista">
+    {relatos.map((r) => <TarjetaRelato relato={r} />)}
+    {relatos.length === 0 && <p style="text-align:center">Pronto, el primer relato.</p>}
+  </section>
+</Base>
