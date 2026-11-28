@@ -5,6 +5,7 @@ lugar: "Madrid, España"
 versiculo: "Salmo 146:9"
 parafrasis: "El Señor cuida de quien llega a una tierra extraña. Aunque no conozcas a nadie, Él camina contigo y va poniendo en tu camino a las personas y las puertas que necesitas."
 etiquetas: ["España","Nuevos comienzos","Fe","Guía práctica"]
+---
 
 El 21 de Noviembre de 2018, a la 6 am de la mañana, puse un pie en Europa. Portugal fue el país que me dió la bienvenida, Llegaba con una maleta, muchas preguntas y la certeza de que no iba sola, aunque no conociera a nadie. Aunque vine con un amigo, nuestra amistad aún estaba en desarrollo.
 Recuerdo aquel miedo escalofriante que recorría mi columna cuando estaba en la fila para migración, tenía un libreto aprendido para las posibles preguntas y el nudo en la garganta por no querer cometer ningún error que me pudiera costar el viaje y mi futuro.
