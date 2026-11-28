@@ -1,7 +1,7 @@
 # Mis Maruchadas 💜
-*Pan de mi vida*
+*Blog personal de mis vivencias y recuerdos, cada uno con una lección de la Biblia.*
 
-Mi blog de vivencias y recuerdos, cada uno con una lección de la Biblia.
+
 
 ## Escribir un relato nuevo
 1. Copia `PLANTILLA-RELATO.md` dentro de `src/content/relatos/`.
